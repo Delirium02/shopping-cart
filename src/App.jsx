@@ -48,8 +48,8 @@ function App() {
 
 	return (
 		<div className="App">
-			<Navbar />
-			<Outlet context={{ products, loading }} />
+			<Navbar cart={cart} />
+			<Outlet context={{ products, loading, cart, addToCart, removeFromCart, updateQuantity }} />
 		</div>
 	);
 }
