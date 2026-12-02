@@ -7,7 +7,18 @@ function App() {
 	const [cart, setCart] = useState([]);
 
 	const addToCart = (item) => {
-		setCart((prevCart) => [...prevCart, item]);
+		const existingItem = cart.some((cartItem) => cartItem.id === item.id);
+		if (existingItem) {
+			setCart((prevCart) =>
+				prevCart.map((cartItem) =>
+					cartItem.id === item.id
+						? { ...cartItem, quantity: cartItem.quantity + item.quantity }
+						: cartItem
+				)
+			);
+		} else {
+			setCart((prevCart) => [...prevCart, item]);
+		}
 	};
 
 	const removeFromCart = (itemId) => {

@@ -83,6 +83,13 @@ body {
     gap: 20px;
 }
 
+.shop_loading {
+    grid-column: 1 / -1;
+    font-size: 24px;
+    text-align: center;
+    padding: 20px 0;
+}
+
 .shop_card {
     display: flex;
     flex-direction: column;
