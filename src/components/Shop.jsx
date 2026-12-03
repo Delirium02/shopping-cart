@@ -38,7 +38,7 @@ function ProductCard({ item, addToCart }) {
 			</div>
 			<div>
 				<button
-					className="shop_button"
+					className="shop_button shop_button-gap"
 					onClick={() => {
 						addToCart({ ...item, quantity });
 						setQuantity(0);

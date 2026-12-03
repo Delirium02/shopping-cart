@@ -15,9 +15,22 @@ function Cart() {
 					{cart.map((item) => (
 						<div key={item.id} className="cart_card">
 							<h2>{item.title}</h2>
-							<p className="cart_item-quantity">
-								Quantity: {item.quantity}
-							</p>
+							<div className="cart_item-info">
+								<p className="cart_item-quantity">
+									Quantity: {item.quantity}
+								</p>
+								<p className="cart_item-price">
+									Price: $
+									{(item.price * item.quantity).toFixed(1)}
+								</p>
+							</div>
+							<div className="cart_item-buttons">
+								<div className="cart_add-reduce">
+									<button className="cart_button">-</button>
+									<button className="cart_button">+</button>
+								</div>
+								<button className="cart_button">Remove</button>
+							</div>
 						</div>
 					))}
 				</div>
@@ -32,7 +45,7 @@ function Cart() {
 					.toFixed(2)}
 			</h3>
 			<button
-				className="cart_button"
+				className="cart_button cart_checkout-button"
 				onClick={() =>
 					cart.length === 0
 						? alert("Your cart is empty!")
