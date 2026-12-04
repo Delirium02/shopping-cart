@@ -26,10 +26,37 @@ function Cart() {
 							</div>
 							<div className="cart_item-buttons">
 								<div className="cart_add-reduce">
-									<button className="cart_button">-</button>
-									<button className="cart_button">+</button>
+									<button
+										className="cart_button"
+										onClick={() => {
+											if (item.quantity >= 2) {
+												updateQuantity(
+													item.id,
+													item.quantity - 1,
+												);
+											}
+										}}
+									>
+										-
+									</button>
+									<button
+										className="cart_button"
+										onClick={() =>
+											updateQuantity(
+												item.id,
+												item.quantity + 1,
+											)
+										}
+									>
+										+
+									</button>
 								</div>
-								<button className="cart_button">Remove</button>
+								<button
+									className="cart_button"
+									onClick={() => removeFromCart(item.id)}
+								>
+									Remove
+								</button>
 							</div>
 						</div>
 					))}

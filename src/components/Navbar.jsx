@@ -12,7 +12,7 @@ function Navbar({ cart }) {
         Shop
       </Link>
       <Link to="/cart" className="navbar_link">
-        <p className="navbar_cart">Cart ({totalItems})</p>
+        <p>Cart {totalItems > 0 ? `(${totalItems})` : ""}</p>
       </Link>
     </nav>
   );
