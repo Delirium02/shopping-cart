@@ -22,7 +22,7 @@ A multi-page shopping cart app built with React and React Router for [The Odin P
 ## Run it locally
 
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-cd your-repo-name
+git clone [https://github.com/Delirium02/shopping-cart.git](https://github.com/Delirium02/shopping-cart.git)
+cd shopping-cart
 npm install
 npm run dev
