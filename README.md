@@ -2,7 +2,7 @@
 
 A multi-page shopping cart app built with React and React Router for [The Odin Project](https://www.theodinproject.com/).
 
-**Live Demo:** [https://shopping-cart.delirium.workers.dev/]
+**Live Demo:** https://shopping-cart.delirium.workers.dev/
 
 ## What it does
 
