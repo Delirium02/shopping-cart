@@ -11,9 +11,10 @@
 
 html,
 body {
-    height: 100%;
+    min-height: 100%;
     font-family: 'Roboto', sans-serif;
-    background-color: antiquewhite;
+    background-color: #faebd7;
+    color: #001c22;
 }
 
 /* Custom CSS */
@@ -23,7 +24,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: antiquewhite;
+    background-color: #faebd7;
     padding: 50px;
     gap: 20px;
 }
@@ -64,7 +65,7 @@ body {
 }
 
 .navbar_link:hover {
-    color: #86c0ff;
+    color: #c98a2c;
 }
 
 /* Shop Styles */
@@ -96,9 +97,35 @@ body {
 .shop_card {
     display: flex;
     flex-direction: column;
-    background-color: rgb(254, 215, 165);
+    background-color: #f5dec0;
     padding: 20px;
     border-radius: 10px;
+}
+
+.shop_img-container, .cart_img-container {
+    object-fit: contain;
+    background-color: #fff6e0;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.shop_item-category {
+    width: fit-content; 
+    font-size: 14px;
+    font-weight: bold;
+    color: #001c22;
+    background-color: #ebd0ab;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.shop_img, .cart_img {
+    max-height: 150px;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 10px;
 }
 
 .shop_item-title {
@@ -122,6 +149,7 @@ body {
 
 .shop_button,
 .cart_button {
+    background-color: #8c5800;
     border: none;
     border-radius: 5px;
     font-size: 18px;
@@ -129,14 +157,21 @@ body {
     transition: all 0.2s ease;
 }
 
-.shop_button-gap {
-    margin-top: 5px;
+.shop_button {
+    color: #ffffff;
+    padding: 10px 20px;
 }
 
-.shop_button:hover {
-    background-color: rgb(255, 198, 122);
+.shop_add-to-cart {
+    margin-top: 5px;
+    width: 100%;
+}
+
+.shop_button:hover,
+.cart_button:hover {
+    background-color: #c98a2c;
     cursor: pointer;
-    transform: scale(1.1);
+    transform: scale(1.01);
 }
 
 .shop_button:active {
@@ -144,16 +179,22 @@ body {
 }
 
 .shop_input {
-    width: 20%;
-    height: 20px;
-    border: 1px solid #ccc;
+    width: 30%;
+    background-color: #fff6e0;
+    border: 1px solid #d4b996;
     border-radius: 5px;
     padding: 10px 5px;
     font-size: 16px;
+    color: #001c22;
+}
+
+.shop_input:focus {
+    outline: none;
+    border-color: #001c22;
 }
 
 .shop_item-price {
-    background-color: rgb(255, 198, 122);
+    background-color: #ebd0ab;
     padding: 5px;
     border-radius: 5px;
 }
@@ -177,7 +218,7 @@ body {
 .cart_card {
     display: flex;
     flex-direction: column;
-    background-color: rgb(254, 215, 165);
+    background-color: #f5dec0;
     margin-top: 30px;
     padding: 20px 20px 5px 20px;
     border-radius: 10px;
@@ -193,8 +234,7 @@ body {
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 10px;
-    background-color: rgb(255, 198, 122);
-
+    background-color: #ebd0ab;
     padding: 10px;
     border-radius: 5px;
 }
@@ -203,8 +243,8 @@ body {
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 10px;
-    color: white;
-    background-color: rgb(124, 70, 0);
+    color: #ffffff;
+    background-color: #8c5800;
     padding: 10px;
     border-radius: 5px;
 }
@@ -233,23 +273,26 @@ body {
     padding: 10px 20px;
     font-size: 18px;
     color: #ffffff;
-    background-color: #001c22;
     border-radius: 5px;
     text-decoration: none;
 }
 
-.cart_button:hover,
-.home_button:hover {
-    background-color: #1f2e3d;
+.cart_checkout-button {
+    margin: 20px auto;
+    background-color: #001c22;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.home_button:hover,
+.cart_checkout-button:hover {
+    background-color: #0d3b45;
     cursor: pointer;
     transform: scale(1.1);
 }
 
 .cart_button:active,
-.home_button:active {
+.home_button:active,
+.cart_checkout-button:active {
     transform: scale(0.9);
-}
-
-.cart_checkout-button {
-    margin: 20px auto;
 }

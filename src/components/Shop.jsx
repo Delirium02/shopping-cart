@@ -16,6 +16,10 @@ function ProductCard({ item, addToCart }) {
 
 	return (
 		<div className="shop_card">
+			<div className="shop_img-container">
+				<p className="shop_item-category">{item.category.toUpperCase()}</p>
+				<img src={item.image} className="shop_img" />
+			</div>
 			<h4 className="shop_item-title">{item.title}</h4>
 			<div className="shop_options">
 				<div>
@@ -38,7 +42,7 @@ function ProductCard({ item, addToCart }) {
 			</div>
 			<div>
 				<button
-					className="shop_button shop_button-gap"
+					className="shop_button shop_add-to-cart"
 					onClick={() => {
 						addToCart({ ...item, quantity });
 						setQuantity(0);
