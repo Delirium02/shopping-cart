@@ -1,16 +1,28 @@
-# React + Vite
+# Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-page shopping cart app built with React and React Router for [The Odin Project](https://www.theodinproject.com/).
 
-Currently, two official plugins are available:
+**Live Demo:** https://shopping-cart.delirium.workers.dev/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+- Fetches product listings from the [FakeStore API](https://fakestoreapi.com/)
+- Lets you adjust quantities with `+`/`-` buttons or type a number directly before adding to the cart
+- Updates item quantities, removes items, and calculates the cart total automatically
+- Uses React Router (`Outlet` context) to share cart state across the Home, Shop, and Cart pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built with
 
-## Expanding the ESLint configuration
+- React
+- React Router
+- Vite
+- CSS
+- FakeStore API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run it locally
+
+```bash
+git clone [https://github.com/Delirium02/shopping-cart.git](https://github.com/Delirium02/shopping-cart.git)
+cd shopping-cart
+npm install
+npm run dev
