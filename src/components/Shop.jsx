@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useOutletContext } from "react-router";
 
 function ProductCard({ item, addToCart }) {
 	const [quantity, setQuantity] = useState(0);
+	const [showMessage, setShowMessage] = useState(false);
 
 	const increaseQuantity = () => {
 		setQuantity((prevQuantity) => prevQuantity + 1);
@@ -44,13 +45,27 @@ function ProductCard({ item, addToCart }) {
 				<button
 					className="shop_button shop_add-to-cart"
 					onClick={() => {
+						if (quantity === 0) return;
 						addToCart({ ...item, quantity });
 						setQuantity(0);
+						setShowMessage(true);
+						setTimeout(() => {
+							setShowMessage(false);
+						}, 2000);
 					}}
 				>
-					Add To Cart
+					{showMessage ? (
+						<span className="added-to-cart-message">
+							Added to Cart!
+						</span>
+					) : (
+						"Add to Cart"
+					)}
+					
 				</button>
+				
 			</div>
+			
 		</div>
 	);
 }
